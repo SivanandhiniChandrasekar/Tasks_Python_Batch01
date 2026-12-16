@@ -77,13 +77,13 @@ Price: 1500
 Available Stock: 8
 Total Products: 2
 ```
-
 ## Student tasks
 
-1. Implement the `Product` class.
+1. Implement the 'Product' class.
 2. Create at least three product objects.
 3. Update the price of one product.
 4. Purchase products and check stock modification.
 5. Display the details of each product.
 
 **Condition:** Use only the concepts covered on Day 1. Do not use encapsulation, private attributes, getters, setters, or properties yet.
+
