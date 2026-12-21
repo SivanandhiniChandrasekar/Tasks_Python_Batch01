@@ -1,0 +1,10 @@
+Create an abstract class Vehicle with start() and stop() methods.	
+Create Car and Bike classes implementing Vehicle methods.
+Create an abstract Employee class with salary calculation.	
+Create different notification classes for Email and SMS.	
+Create an abstract Database class with connect and disconnect methods.	
+Create a Shape class with an abstract area() method.	
+Create different discount classes implementing calculate_discount().	
+Create an abstract Logger class with file and console implementations.	
+Create an abstract Order class with place and cancel methods.	
+Create a common Authentication class with Password and OTP implementations.
